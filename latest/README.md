@@ -1,7 +1,7 @@
-# Weekly Wager Race - Dec 14-20
+# Weekly Wager Race - Dec 21-27
 
-**[Download PNG](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2014-20.png) · [Download zip](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2014-20.zip)**
+**[Download PNG](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2021-27.png) · [Download zip](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2021-27.zip)**
 
-[![Weekly Wager Race - Dec 14-20](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2014-20.png)](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2014-20.png)
+[![Weekly Wager Race - Dec 21-27](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2021-27.png)](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2021-27.png)
 
-Colour 2 — Gold.
+Colour 3 — Brand Violet.
