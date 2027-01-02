@@ -1,7 +1,7 @@
-# Weekly Wager Race - Dec 28-Jan 3
+# Weekly Wager Race - Jan 4-10
 
-**[Download PNG](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2028-Jan%203.png) · [Download zip](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2028-Jan%203.zip)**
+**[Download PNG](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Jan%204-10.png) · [Download zip](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Jan%204-10.zip)**
 
-[![Weekly Wager Race - Dec 28-Jan 3](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2028-Jan%203.png)](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Dec%2028-Jan%203.png)
+[![Weekly Wager Race - Jan 4-10](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Jan%204-10.png)](https://github.com/alexjackpot/weekly-race-bot/raw/main/latest/Weekly%20Wager%20Race%20-%20Jan%204-10.png)
 
-Colour 4 — Indigo.
+Colour 5 — Azure.
